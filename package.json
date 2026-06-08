@@ -1,0 +1,18 @@
+{
+  "name": "@page1/sdk",
+  "version": "0.1.0",
+  "description": "Page1 API SDK — data products, chat apps, artifacts, dashboards",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "files": [
+    "*.ts"
+  ],
+  "dependencies": {
+    "socket.io-client": "^4.8.1"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  },
+  "license": "MIT",
+  "sideEffects": false
+}
